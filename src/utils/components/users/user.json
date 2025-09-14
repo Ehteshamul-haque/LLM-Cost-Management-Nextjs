@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "687642e50161bebf3a13cf59"
+  },
+  "username": "john",
+  "password": "$2b$10$y4MVQa3E72bCauk194JL2uTB0jXYYc5vl03fVHlbvjRAq2grCsTiS",
+  "email": "test@gmail.com",
+  "name": "John",
+  "role": "manager",
+  "createdAt": {
+    "$date": "2025-07-15T12:00:37.163Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T12:03:12.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c696e283f24fec6eafd6cb"
+  },
+  "name": "John Doe",
+  "email": "john@test.com",
+  "password": "$2b$10$qEq0lZvdyqv48aD/AU5B0u9x4UG62gENYyd2YkGPRgFO3cLGOZPUa",
+  "role": "admin",
+  "teamId": null,
+  "createdAt": {
+    "$date": "2025-09-14T10:20:18.627Z"
+  },
+  "__v": 1,
+  "isSuperAdmin": true
+},
+{
+  "_id": {
+    "$oid": "68c69db33faad3eaa9e070cd"
+  },
+  "name": "test admin",
+  "email": "test@123.com",
+  "password": "$2b$10$ILbNv9PgE7QRHxy9M2HeBuB7Zo7Rqzey1hLgPx/Y/a.RtMN84r8FK",
+  "role": "admin",
+  "teamId": null,
+  "createdAt": {
+    "$date": "2025-09-14T10:49:23.194Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6b78599b4fca657b25b29"
+  },
+  "name": "Manger user",
+  "email": "manager@test.com",
+  "password": "$2b$10$qeENkMZa91j3dbi.AXJ3.OCaZUuEIr3u0iZz92T8ZXn.ifSZJn05C",
+  "role": "manager",
+  "teamId": null,
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-14T12:39:33.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6b79f99b4fca657b25b2c"
+  },
+  "name": "Engineer user",
+  "email": "engineer@test.com",
+  "password": "$2b$10$yzEmA7rEZi1NraAGLwOEvunb65zbOJKq1kU0qVXzanY94RpNr44e2",
+  "role": "engineer",
+  "teamId": null,
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-14T12:39:59.962Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6b7a899b4fca657b25b2f"
+  },
+  "name": "viewer user",
+  "email": "viewer@test.com",
+  "password": "$2b$10$xa7BzWvHlsHWz7M2MXyCkOm/PkG5WT/aOgyNxSzkdgdJ6Ijw2da1u",
+  "role": "viewer",
+  "teamId": null,
+  "isSuperAdmin": false,
+  "createdAt": {
+    "$date": "2025-09-14T12:40:08.071Z"
+  },
+  "__v": 0
+}]
