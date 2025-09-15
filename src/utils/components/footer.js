@@ -7,7 +7,7 @@ export default function FooterComp() {
                 textAlign: "center",
             }}
         >
-            Creative Engine © {new Date().getFullYear()} -- Crafted @ Unibots
+            Next Js © {new Date().getFullYear()} 
         </Footer>
     );
 }
